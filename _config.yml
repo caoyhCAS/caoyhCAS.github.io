@@ -7,7 +7,7 @@ url: "https://caoyhcas.github.io"
 baseurl: ""
 repository: "caoyhCAS/caoyhCAS.github.io"
 
-remote_theme: "academicpages/academicpages.github.io"
+remote_theme: "academicpages/academicpages.github.io@a962ac052faf0679e7ce551fdcb6ea1b968a8ea6"
 
 author:
   avatar: "https://avatars.githubusercontent.com/u/115216957?v=4"
