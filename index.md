@@ -142,6 +142,10 @@ Publications are listed in reverse chronological order. My name is shown in **bo
 
 <sup>#</sup> Co-first authors; <sup>&#42;</sup> Corresponding authors (including co-corresponding authors). Journal metrics are 5-year Journal Impact Factors (JIFs), with the reporting year shown.
 
+### 2026
+
+1. **Yinhong Cao**<sup>#,&#42;</sup>, Qingwen Chen<sup>#</sup>, Zepeng Hu<sup>#</sup>, Chunyan Hai<sup>#</sup>, Junhui Zhang<sup>#</sup>, Qianjin Li, Liquan Kou, Hongcui Pei, Xiuli Fan, Lianlian Hu, Jiayi Yin, Xiaoguang Song, Alisdair R. Fernie, Zefu Lu, Hong Yu, Youjun Zhang<sup>&#42;</sup>, Xiaojian Peng<sup>&#42;</sup>, Xia Xu<sup>&#42;</sup>, & Jiayang Li<sup>&#42;</sup> (2026). [Regulatory evolution assembles a convergent natural-rubber phenotype in dandelion](https://doi.org/10.1016/j.xinn.2026.101637). *The Innovation*, **7**(12), 101637.
+
 ### 2025
 
 1. **Yinhong Cao**<sup>#</sup>, Qingwen Chen<sup>#</sup>, Xia Xu<sup>#</sup>, Alisdair R. Fernie, Jiayang Li<sup>&#42;</sup>, & Youjun Zhang<sup>&#42;</sup> (2025). [Insights from natural rubber biosynthesis evolution for pathway engineering](https://doi.org/10.1016/j.tplants.2025.03.013). *Trends in Plant Science*, **30**(8), 897–912. [5-year JIF (2025): **23.7**](https://www.cell.com/metrics).
